@@ -15,7 +15,7 @@ Central repository documenting all weekly tasks, source code, screenshots, and r
 | Week | Task Title | Folder | Status |
 | :--- | :--- | :--- | :--- |
 | **Week 1** | Build the Page Structure (Semantic HTML5 Portfolio) | [`week1/`](./week1) | Completed |
-| **Week 2** | Styling & Responsive Layout *(Upcoming)* | `week2/` | Pending |
+| **Week 2** | Styling & Responsive Layout *(Upcoming)* | [`week1/`](./week2) | Completed |
 | **Week 3** | Interactivity & JavaScript *(Upcoming)* | `week3/` | Pending |
 | **Week 4** | Final Project & Deployment *(Upcoming)* | `week4/` | Pending |
 
