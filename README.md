@@ -30,7 +30,10 @@ YuvaIntern-Web-Development-Winter-Internship/
 │   ├── index.html                                         # Multi-section semantic HTML5 portfolio
 │   ├── screenshot_week1_index.html.png                    # Full-page browser output screenshot
 │   └── Week1_WebDev_Internship_Report_Vivek_Kumar.docx    # Week 1 submission report
-├── week2/                                                 # Upcoming
+├── week2/
+│   ├── index.html                                         # Multi-section semantic HTML5 portfolio
+│   ├── Screenshot/                                         # Full and diff device view browser output screenshot
+│   └── Week2_WebDev_Internship_Report_Vivek_Kumar.docx    # Week 2 submission report
 ├── week3/                                                 # Upcoming
 └── week4/                                                 # Upcoming
 ```
