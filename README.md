@@ -2,7 +2,7 @@
 
 ![Internship](https://img.shields.io/badge/YuvaIntern-Web%20Development%20Winter%20Internship-1D4ED8?style=flat)
 ![Duration](https://img.shields.io/badge/Duration-4%20Weeks%20(Dec%202026)-0F172A?style=flat)
-![Progress](https://img.shields.io/badge/Progress-1%2F4%20Weeks%20Completed-10B981?style=flat)
+![Progress](https://img.shields.io/badge/Progress-2%2F4%20Weeks%20Completed-10B981?style=flat)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
