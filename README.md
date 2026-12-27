@@ -23,7 +23,7 @@ Central repository documenting all weekly tasks, source code, screenshots, perfo
 | **Week 1** | Build the Page Structure (Semantic HTML5 Portfolio) | [`week1/`](./week1) | Completed |
 | **Week 2** | Style It with CSS (Responsive Layout) | [`week2/`](./week2) | Completed |
 | **Week 3** | Add JavaScript (Interactive Features) | [`week3/`](./week3) | Completed |
-| **Week 4** | Publish Your Website (GitHub Pages & PageSpeed Audit) | [`week4/`](./week4) &bull; [Live Site](https://viveksharma-new.github.io/vivek-portfolio/) | Completed |
+| **Week 4** | Publish Your Website (GitHub Pages & PageSpeed Audit) | [`week4/`](https://github.com/Viveksharma-new/vivek-portfolio) &bull; [Live Site](https://viveksharma-new.github.io/vivek-portfolio/) | Completed |
 
 ---
 
