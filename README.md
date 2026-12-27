@@ -2,7 +2,7 @@
 
 ![Internship](https://img.shields.io/badge/YuvaIntern-Web%20Development%20Winter%20Internship-1D4ED8?style=flat)
 ![Duration](https://img.shields.io/badge/Duration-4%20Weeks%20(Dec%202026)-0F172A?style=flat)
-![Progress](https://img.shields.io/badge/Progress-3%2F4%20Weeks%20Completed-10B981?style=flat)
+![Progress](https://img.shields.io/badge/Progress-4%2F4%20Weeks%20Completed-10B981?style=flat)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
@@ -17,7 +17,7 @@ Central repository documenting all weekly tasks, source code, screenshots, and r
 | **Week 1** | Build the Page Structure (Semantic HTML5 Portfolio) | [`Week1/`](./week1) | Completed |
 | **Week 2** | Styling & Responsive Layout *(Upcoming)* | [`Week2/`](./week2) | Completed |
 | **Week 3** | Interactivity & JavaScript *(Upcoming)* | [`Week3/`](./week3) | Completed |
-| **Week 4** | Final Project & Deployment *(Upcoming)* | `Week4/` | Pending |
+| **Week 4** | Final Project & Deployment *(Upcoming)* | [`Week4/`](https://viveksharma-new.github.io/vivek-portfolio/) | Completed |
 
 ---
 
